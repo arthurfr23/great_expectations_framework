@@ -1,0 +1,2 @@
+great_expectations>=0.18.0
+typing_extensions>=4.12
